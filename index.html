@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TU &amp; IO — La vendetta dei serpenti · akm Egypt</title>
+    <meta
+      name="description"
+      content="TU &amp; IO / La vendetta dei serpenti — contemporary streetwear by akm Egypt. Denim, tees, polos, and knits. @akm_uu on Instagram."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="mark" href="#top" aria-label="TU and IO — home">
+        <span class="mark-shape"></span>
+        <span class="mark-lockup">
+          <span class="mark-text mark-text-serif" translate="no">TU &amp; IO</span>
+          <span class="mark-handle" lang="it">La vendetta dei serpenti</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#feed">Feed</a>
+        <a href="#story">Story</a>
+        <a
+          href="https://www.instagram.com/akm_uu/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Instagram</a
+        >
+        <button type="button" class="nav-cta nav-cart-btn" id="cart-toggle" aria-controls="cart-drawer">
+          Bag <span class="cart-badge" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </nav>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-panel"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </header>
+
+    <div id="mobile-panel" class="mobile-panel" hidden>
+      <a href="#shop">Shop</a>
+      <a href="#feed">Feed</a>
+      <a href="#story">Story</a>
+      <a href="https://www.instagram.com/akm_uu/" target="_blank" rel="noopener noreferrer"
+        >Instagram</a
+      >
+      <button type="button" class="mobile-panel-cart" id="cart-toggle-mobile" aria-controls="cart-drawer">
+        Bag · <span id="cart-count-mobile">0</span>
+      </button>
+    </div>
+
+    <aside
+      id="cart-drawer"
+      class="cart-drawer"
+      aria-hidden="true"
+      aria-labelledby="cart-title"
+    >
+      <div class="cart-drawer-header">
+        <h2 id="cart-title">Your bag</h2>
+        <button type="button" class="cart-close" id="close-cart" aria-label="Close bag">
+          Close
+        </button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-summary">
+        <div class="cart-row">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">0 EGP</strong>
+        </div>
+        <p class="cart-demo-note">Demo checkout — connect a payment provider to go live.</p>
+        <button type="button" class="btn btn-primary btn-full" id="checkout-demo">Checkout</button>
+      </div>
+    </aside>
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+
+    <main id="top">
+      <section class="hero hero--brand">
+        <div class="hero-grid hero-grid--split">
+          <div class="hero-copy">
+            <p class="hero-eyebrow reveal" data-reveal>
+              <span class="eyebrow-line"></span>
+              akm Egypt · Showroom &amp; street
+            </p>
+            <h1 class="hero-title reveal" data-reveal>
+              <span class="hero-wordmark" translate="no">TU &amp; IO</span>
+              <span class="hero-title-strap"
+                >Relaxed denim, embroidered tees, polos, and knits — the same rhythm as your
+                <span class="title-accent">Instagram grid</span>.</span
+              >
+            </h1>
+            <div class="hero-aside reveal" data-reveal>
+              <p class="hero-lede" lang="it">
+                <strong class="hero-name" translate="no">La vendetta dei serpenti</strong>
+                — the line behind the embroidery. Neutrals with the occasional flash of red or
+                citrus, rack shots and fit pics from the store, new pieces teased on
+                <a href="https://www.instagram.com/akm_uu/">@akm_uu</a>. This site is a demo
+                storefront; plug in real SKUs and checkout when you go live.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#shop">Shop the demo drop</a>
+                <a
+                  class="btn btn-ghost"
+                  href="https://www.instagram.com/akm_uu/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Follow on Instagram</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual reveal" data-reveal aria-hidden="true">
+            <div class="hero-visual-frame"></div>
+          </div>
+        </div>
+        <div class="hero-marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Denim</span>
+            <span class="marquee-dot">◆</span>
+            <span>Embroidered tees</span>
+            <span class="marquee-dot">◆</span>
+            <span>Polos &amp; shirts</span>
+            <span class="marquee-dot">◆</span>
+            <span>Waffle knits</span>
+            <span class="marquee-dot">◆</span>
+            <span>Showroom drops</span>
+            <span class="marquee-dot">◆</span>
+            <span>Denim</span>
+            <span class="marquee-dot">◆</span>
+            <span>Embroidered tees</span>
+            <span class="marquee-dot">◆</span>
+            <span>Polos &amp; shirts</span>
+            <span class="marquee-dot">◆</span>
+            <span>Waffle knits</span>
+            <span class="marquee-dot">◆</span>
+            <span>Showroom drops</span>
+            <span class="marquee-dot">◆</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip">
+        <div class="container strip-inner">
+          <p class="strip-label">What you see on @akm_uu</p>
+          <ul class="strip-list">
+            <li>Fit pics &amp; rack shots from the store — same energy as the feed</li>
+            <li>Baggy denim, polos, linen shirts, and textured knits</li>
+            <li>Embroidered staples: <span translate="no">TU &amp; IO</span> · La vendetta dei serpenti</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="feed" class="feed section">
+        <div class="container">
+          <header class="section-head reveal" data-reveal>
+            <h2>From the feed</h2>
+            <p>
+              Snapshot of your current grid — reds, blues, neutrals, and showroom rails. New
+              reels and posts always land on
+              <a href="https://www.instagram.com/akm_uu/">Instagram</a> first.
+            </p>
+          </header>
+          <figure class="feed-frame reveal" data-reveal>
+            <img
+              src="assets/instagram-feed-grid.png"
+              width="1200"
+              height="2133"
+              alt="Instagram profile grid for @akm_uu: streetwear and denim, tees including TU and IO embroidery, polos, knits, and in-store photography."
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption class="feed-caption">
+              <a
+                class="btn btn-ghost"
+                href="https://www.instagram.com/akm_uu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open @akm_uu</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="shop" class="shop section">
+        <div class="container">
+          <header class="section-head reveal" data-reveal>
+            <h2>Shop the line</h2>
+            <p>
+              Demo pieces typed to match your posts: embroidered tee, scarlatto crew, denim, polos,
+              linen shirt, waffle knit. Swap in real photos and prices — cart totals stay in EGP.
+            </p>
+          </header>
+          <div class="shop-toolbar reveal" data-reveal>
+            <label class="shop-search">
+              <span class="visually-hidden">Search products</span>
+              <input type="search" id="search-input" placeholder="Search pieces…" autocomplete="off" />
+            </label>
+            <label class="shop-filter">
+              <span class="visually-hidden">Category</span>
+              <select id="category-filter" aria-label="Filter by category">
+                <option value="all">All categories</option>
+              </select>
+            </label>
+          </div>
+          <div class="product-grid" id="product-grid"></div>
+        </div>
+      </section>
+
+      <section id="story" class="story section">
+        <div class="container story-grid">
+          <div class="story-intro reveal" data-reveal>
+            <h2>TU &amp; IO</h2>
+            <p>
+              The name on the tee — silver type, red subline — is the heart of the drop. Under
+              <strong translate="no">akm Egypt</strong>, the story stays minimal: honest fabric,
+              relaxed fits, and color that breaks the neutrals when it needs to.
+            </p>
+          </div>
+          <ul class="story-pillars">
+            <li class="reveal" data-reveal>
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Showroom energy</h3>
+                <p>
+                  Rails, hangers, and in-store light — your content already reads like a lookbook.
+                  The site mirrors that grid-first, product-forward tone.
+                </p>
+              </div>
+            </li>
+            <li class="reveal" data-reveal>
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Denim &amp; basics</h3>
+                <p>
+                  Baggy washes, straight cuts, black wide-legs: the silhouettes customers see in
+                  reels and stills.
+                </p>
+              </div>
+            </li>
+            <li class="reveal" data-reveal>
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>First on Instagram</h3>
+                <p>
+                  Most posts are video — drops and styling live on
+                  <a href="https://www.instagram.com/akm_uu/">@akm_uu</a> before they hit the
+                  cart.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal" data-reveal>
+            <h2>Stockists &amp; early access</h2>
+            <p>
+              Wholesale, press, or want first notice on the next run? Leave your email — or DM
+              <a href="https://www.instagram.com/akm_uu/">@akm_uu</a>.
+            </p>
+          </div>
+          <form class="contact-form reveal" data-reveal action="#" method="post">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label class="field field-full">
+              <span>Message (optional)</span>
+              <textarea name="message" rows="3"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-full">Join the list</button>
+            <p class="form-note">
+              Demo form — connect Mailchimp, Klaviyo, or your inbox before launch.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year"></span>
+          <span translate="no">TU &amp; IO</span> · akm Egypt. Demo storefront — wire payments to
+          go live.
+        </p>
+        <div class="footer-links">
+          <a
+            href="https://www.instagram.com/akm_uu/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >@akm_uu</a
+          >
+          <a href="mailto:orders@akmegypt.com">orders@akmegypt.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
